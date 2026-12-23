@@ -1,8 +1,6 @@
 module github.com/aquasecurity/harbor-scanner-trivy
 
-go 1.26.11
-
-toolchain go1.26.12
+go 1.27.5
 
 require (
 	github.com/alicebob/miniredis/v2 v2.33.0
